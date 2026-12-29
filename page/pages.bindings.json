@@ -1,0 +1,1472 @@
+{
+  "mode": {
+    "title": "Roman's pointing mode, newest readings",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_MODE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "filter": {
+    "title": "Filter in front of the camera, newest readings",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "WFI_MCE_EWA_FILTER_POS"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "q1": {
+    "title": "Roman's attitude quaternion, part 1 of 4",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_QBJ_1"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "q2": {
+    "title": "Roman's attitude quaternion, part 2 of 4",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_QBJ_2"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "q3": {
+    "title": "Roman's attitude quaternion, part 3 of 4",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_QBJ_3"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "q4": {
+    "title": "Roman's attitude quaternion, part 4 of 4",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_QBJ_4"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "rate1": {
+    "title": "Roman's turn rate about its telescope axis (roll)",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_WBJ_1"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "rate2": {
+    "title": "Roman's turn rate about its sideways axis (pitch)",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_WBJ_2"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "rate3": {
+    "title": "Roman's turn rate about its solar panel axis (yaw)",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_WBJ_3"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "wheel1": {
+    "title": "Reaction wheel 1 speed, as listed, unit not given",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_RW1_RATE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "wheel2": {
+    "title": "Reaction wheel 2 speed, as listed, unit not given",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_RW2_RATE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "wheel3": {
+    "title": "Reaction wheel 3 speed, as listed, unit not given",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_RW3_RATE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "wheel4": {
+    "title": "Reaction wheel 4 speed, as listed, unit not given",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_RW4_RATE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "wheel5": {
+    "title": "Reaction wheel 5 speed, as listed, unit not given",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_RW5_RATE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "wheel6": {
+    "title": "Reaction wheel 6 speed, as listed, unit not given",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_RW6_RATE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "sun1": {
+    "title": "Direction to the Sun, worked out on board Roman, part 1 of 3",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_EPHEM_SUNVECJ_1"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "sun2": {
+    "title": "Direction to the Sun, worked out on board Roman, part 2 of 3",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_EPHEM_SUNVECJ_2"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "sun3": {
+    "title": "Direction to the Sun, worked out on board Roman, part 3 of 3",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_EPHEM_SUNVECJ_3"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "earth1": {
+    "title": "Direction to the Earth, worked out on board Roman, part 1 of 3",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_EPHEM_EARTHVECJ_1"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "earth2": {
+    "title": "Direction to the Earth, worked out on board Roman, part 2 of 3",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_EPHEM_EARTHVECJ_2"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "earth3": {
+    "title": "Direction to the Earth, worked out on board Roman, part 3 of 3",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_EPHEM_EARTHVECJ_3"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "shots": {
+    "title": "Newest Roman shots listed in the image archive",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "json",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/search/roman/api/v0.1/search",
+      "url_options": {
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body_type": "raw",
+        "body_content_type": "application/json",
+        "data": "{\"conditions\": [{\"exposure_start_time\": \"${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}..${__timeTo:date:YYYY-MM-DDTHH:mm:ss}\"}, {\"detector\": \"WFI01\"}], \"select_cols\": [\"visit_id\", \"optical_element\", \"exposure_start_time\", \"exposure_end_time\", \"target_ra\", \"target_dec\", \"program_title\"], \"limit\": 200, \"skip_count\": true}"
+      },
+      "root_selector": "results",
+      "columns": [
+        {
+          "selector": "exposure_start_time",
+          "text": "start",
+          "type": "string"
+        },
+        {
+          "selector": "exposure_end_time",
+          "text": "end",
+          "type": "string"
+        },
+        {
+          "selector": "optical_element",
+          "text": "filter",
+          "type": "string"
+        },
+        {
+          "selector": "target_ra",
+          "text": "ra",
+          "type": "number"
+        },
+        {
+          "selector": "target_dec",
+          "text": "dec",
+          "type": "number"
+        },
+        {
+          "selector": "program_title",
+          "text": "program",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "barrel": {
+    "title": "Shell temperature, panel 1B",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "CDHA_TCS_OBA_PNL1B_T1"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "telescope": {
+    "title": "Telescope temperature, sensor 1",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "CDHA_TCS_OTA_SURVSNS1_T_FINE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "file": {
+    "title": "Newest camera science file",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SDRFA_DR_BIN0_FILENAME"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "antenna": {
+    "title": "Antenna mode",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_HGAMODE"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "nearLimit": {
+    "title": "Wheels near saturation",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_AC_SDR_NUMWHLSNEARSAT"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "number"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "gyroA": {
+    "title": "Gyro A status",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_GYA_STATUS"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "gyroB": {
+    "title": "Gyro B status",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_GYB_STATUS"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "gyroC": {
+    "title": "Gyro C status",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_GYC_STATUS"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "gyroD": {
+    "title": "Gyro D status",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "csv",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://mast.stsci.edu/edp/api/v0.1/mnemonics/spa/roman/data",
+      "url_options": {
+        "method": "GET",
+        "params": [
+          {
+            "key": "mnemonic",
+            "value": "SCF_DI_SDR_GYD_STATUS"
+          },
+          {
+            "key": "s_time",
+            "value": "${__timeFrom:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "e_time",
+            "value": "${__timeTo:date:YYYY-MM-DDTHH:mm:ss}"
+          },
+          {
+            "key": "result_format",
+            "value": "csv"
+          }
+        ]
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "ObsTime",
+          "text": "time",
+          "type": "timestamp"
+        },
+        {
+          "selector": "EUValue",
+          "text": "value",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  },
+  "files": {
+    "title": "Photos and daily updates from the project's GitHub folder",
+    "datasourceUid": "grafanacloud-infinity",
+    "query": {
+      "type": "json",
+      "source": "url",
+      "format": "table",
+      "parser": "backend",
+      "url": "https://raw.githubusercontent.com/jcharles-cmd/how-a-picture-happens/main/data/${__timeFrom:date:YYYY-MM-DD}.json",
+      "url_options": {
+        "method": "GET"
+      },
+      "root_selector": "",
+      "columns": [
+        {
+          "selector": "name",
+          "text": "name",
+          "type": "string"
+        },
+        {
+          "selector": "part",
+          "text": "part",
+          "type": "number"
+        },
+        {
+          "selector": "text",
+          "text": "text",
+          "type": "string"
+        }
+      ],
+      "filters": []
+    }
+  }
+}
